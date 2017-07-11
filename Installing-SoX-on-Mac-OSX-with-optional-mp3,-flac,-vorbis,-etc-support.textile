@@ -91,7 +91,7 @@ sox:      SoX v
 
 sox FAIL sox: Not enough input filenames specified
 
-Usage summary: [gopts] [[fopts] infile]... [fopts] outfile [effect [effopt]]...
+Usage summary: [gopts] [ [fopts] infile]... [fopts] outfile [effect [effopt] ]...
 
 SPECIAL FILENAMES (infile, outfile):
 -                        Pipe/redirect input/output (stdin/stdout); may need -t
@@ -194,5 +194,3 @@ Duration       : 00:05:01.48 = 13295312 samples = 22611.1 CDDA sectors
 File Size      : 1.21M
 Bit Rate       : 32.0k
 Sample Encoding: MPEG audio (layer I, II or III)
-
-
